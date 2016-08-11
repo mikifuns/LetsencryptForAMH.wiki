@@ -7,4 +7,4 @@ Donate Us Alipay
 
 Donate Us Weixin
 
-# # # **PayPal  mikifuns@mikifuns.com** 
+# # # **PayPal  https://paypal.me/mikifuns  ** 
